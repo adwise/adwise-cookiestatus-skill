@@ -1,0 +1,18 @@
+{
+  "name": "cookiestatus",
+  "owner": {
+    "name": "Adwise",
+    "url": "https://www.adwise.nl"
+  },
+  "metadata": {
+    "description": "Browser tracking protection reference based on cookiestatus.com"
+  },
+  "plugins": [
+    {
+      "name": "cookiestatus",
+      "source": "./",
+      "description": "Answers questions about browser tracking protections from the live Cookie Status data.",
+      "version": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "cookiestatus",
+  "description": "Answers questions about browser tracking protections (ITP, ETP, Brave Shields, Edge tracking prevention, third-party cookies, cookie lifetimes, CNAME cloaking, partitioning) from the live Cookie Status data.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Adwise",
+    "url": "https://www.adwise.nl"
+  },
+  "homepage": "https://github.com/adwise-data-intelligence/cookiestatus-skill",
+  "repository": "https://github.com/adwise-data-intelligence/cookiestatus-skill",
+  "license": "MIT",
+  "keywords": ["cookies", "tracking-prevention", "itp", "etp", "privacy", "analytics", "cookiestatus"]
+}
