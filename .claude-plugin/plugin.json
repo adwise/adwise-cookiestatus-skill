@@ -6,8 +6,8 @@
     "name": "Adwise",
     "url": "https://www.adwise.nl"
   },
-  "homepage": "https://github.com/adwise-data-intelligence/cookiestatus-skill",
-  "repository": "https://github.com/adwise-data-intelligence/cookiestatus-skill",
+  "homepage": "https://github.com/adwise/adwise-cookiestatus-skill",
+  "repository": "https://github.com/adwise/adwise-cookiestatus-skill",
   "license": "MIT",
   "keywords": ["cookies", "tracking-prevention", "itp", "etp", "privacy", "analytics", "cookiestatus"]
 }
