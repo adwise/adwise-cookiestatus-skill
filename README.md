@@ -9,7 +9,7 @@ The skill holds no copy of the data. Each time it runs, it reads the YAML files 
 ### Claude Code
 
 ```
-/plugin marketplace add adwise-data-intelligence/cookiestatus-skill
+/plugin marketplace add adwise/adwise-cookiestatus-skill
 /plugin install cookiestatus@cookiestatus
 ```
 
